@@ -8,6 +8,34 @@ entries:
         - name: High Availability Deployment
           url: https://docs.bindplane.com/deployment/kubernetes/server/installation/high-availability
     apiVersion: v2
+    appVersion: 1.105.1
+    created: "2026-11-30T20:03:32.985193072Z"
+    description: Bindplane is an observability pipeline.
+    digest: b082a0c0ef2ae1ae52ed9a827484b9dfdf1931119908504bc6569ed56dd1d9a1
+    home: https://docs.bindplane.com
+    keywords:
+    - kubernetes
+    - bindplane
+    - opentelemetry
+    - telemetry
+    - observability
+    maintainers:
+    - email: joe.sirianni@bindplane.com
+      name: jsirianni
+    - email: travis.malcuit@bindplane.com
+      name: tbm48813
+    name: bindplane
+    type: application
+    urls:
+    - https://github.com/observIQ/bindplane-op-helm/releases/download/bindplane-1.36.3/bindplane-1.36.3.tgz
+    version: 1.36.3
+  - annotations:
+      documentation: |
+        - name: Bindplane Documentation
+          url: https://docs.bindplane.com/deployment/kubernetes/server/installation
+        - name: High Availability Deployment
+          url: https://docs.bindplane.com/deployment/kubernetes/server/installation/high-availability
+    apiVersion: v2
     appVersion: 1.105.0
     created: "2026-11-16T19:45:04.828630908Z"
     description: Bindplane is an observability pipeline.
@@ -5303,4 +5331,4 @@ entries:
     urls:
     - https://github.com/observIQ/bindplane-op-helm/releases/download/bindplane-0.0.1/bindplane-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-16T19:45:04.82899312Z"
+generated: "2026-11-30T20:03:32.985699182Z"

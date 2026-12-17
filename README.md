@@ -6,6 +6,13 @@
 
 This repository contains a Helm chart for [Bindplane](https://bindplane.com).
 
+> [!NOTE]
+> The [Bindplane Operator](https://github.com/observIQ/bindplane-operator) is the preferred solution for
+> installing Bindplane on Kubernetes. See the operator's
+> [Getting Started](https://github.com/observIQ/bindplane-operator/blob/main/docs/getting-started.md) guide.
+>
+> The Bindplane Helm chart is **not** deprecated and will continue to receive support.
+
 ## Prerequisites
 
 ### Postgres

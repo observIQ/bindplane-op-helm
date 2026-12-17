@@ -11,7 +11,8 @@ This repository contains a Helm chart for [Bindplane](https://bindplane.com).
 > installing Bindplane on Kubernetes. See the operator's
 > [Getting Started](https://github.com/observIQ/bindplane-operator/blob/main/docs/getting-started.md) guide.
 >
-> The Bindplane Helm chart is **not** deprecated and will continue to receive support.
+> New users should prefer the operator. Existing users can continue to use the Bindplane Helm chart, which is
+> **not** deprecated and will continue to receive support.
 
 ## Prerequisites
 
